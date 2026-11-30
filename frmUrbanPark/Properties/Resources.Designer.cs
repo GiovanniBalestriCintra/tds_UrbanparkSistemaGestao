@@ -83,6 +83,16 @@ namespace frmUrbanPark.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap BannerEntrada3 {
+            get {
+                object obj = ResourceManager.GetObject("BannerEntrada3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap BannerSaida {
             get {
                 object obj = ResourceManager.GetObject("BannerSaida", resourceCulture);
@@ -96,6 +106,16 @@ namespace frmUrbanPark.Properties {
         internal static System.Drawing.Bitmap BannerSaida2 {
             get {
                 object obj = ResourceManager.GetObject("BannerSaida2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap BannerSaida3 {
+            get {
+                object obj = ResourceManager.GetObject("BannerSaida3", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

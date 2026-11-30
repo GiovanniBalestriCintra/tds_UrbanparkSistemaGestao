@@ -246,6 +246,7 @@
             btnRegistrarEntrada.TabIndex = 4;
             btnRegistrarEntrada.Text = "Registrar Entrada";
             btnRegistrarEntrada.UseVisualStyleBackColor = false;
+            btnRegistrarEntrada.Click += btnRegistrarEntrada_Click;
             // 
             // btnCancelar
             // 
@@ -272,7 +273,7 @@
             // BannerEntrada
             // 
             BannerEntrada.Dock = DockStyle.Top;
-            BannerEntrada.Image = Properties.Resources.BannerEntrada2;
+            BannerEntrada.Image = Properties.Resources.BannerEntrada3;
             BannerEntrada.Location = new Point(0, 0);
             BannerEntrada.Name = "BannerEntrada";
             BannerEntrada.Size = new Size(800, 75);

@@ -67,7 +67,10 @@ namespace frmUrbanPark
                 // Inicializa o formulário de entrada e passa as informações da vaga.
                 FrmRegistrarEntrada frmEntrada = new FrmRegistrarEntrada(cardSelecionado.NumeroVaga, cardSelecionado.IdVaga);
 
-                frmEntrada.ShowDialog();
+                if (frmEntrada.ShowDialog() == DialogResult.OK)
+                {
+                    CarregarDadosEMontarVisualizacao();
+                }
             }
             else
             {
