@@ -292,6 +292,7 @@
             Controls.Add(grpMovimentacao);
             Controls.Add(grpBuscarVeiculo);
             Name = "FrmRegistrarEntrada";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Registrar Entrada";
             Load += FrmRegistrarEntrada_Load;
             grpBuscarVeiculo.ResumeLayout(false);

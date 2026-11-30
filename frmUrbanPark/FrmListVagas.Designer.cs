@@ -47,6 +47,7 @@
             ClientSize = new Size(800, 450);
             Controls.Add(flwCardVagas);
             Name = "FrmListVagas";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = " ";
             Load += FrmListVagas_Load;
             ResumeLayout(false);

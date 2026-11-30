@@ -49,22 +49,19 @@
             dateTimePicker1 = new DateTimePicker();
             lblDataHoraEntrada = new Label();
             lblHoraSaida = new Label();
-            maskedTextBox1 = new MaskedTextBox();
-            lblPlacaVeiculo = new Label();
-            btnBuscarPorPlaca = new Button();
             grpDadosVeiculo = new GroupBox();
+            txtPlacaSaida = new TextBox();
+            lblPlacaSaida = new Label();
             textBox2 = new TextBox();
             textBox4 = new TextBox();
             textBox1 = new TextBox();
             lblVaga = new Label();
             lblPlaca = new Label();
-            grpBuscarVeiculo = new GroupBox();
             pictureBox1 = new PictureBox();
             panel1.SuspendLayout();
             grpMovimentacao.SuspendLayout();
             grpCalculo.SuspendLayout();
             grpDadosVeiculo.SuspendLayout();
-            grpBuscarVeiculo.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
@@ -107,7 +104,7 @@
             lblCorModelo.AutoSize = true;
             lblCorModelo.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblCorModelo.ForeColor = SystemColors.Desktop;
-            lblCorModelo.Location = new Point(10, 92);
+            lblCorModelo.Location = new Point(10, 146);
             lblCorModelo.Name = "lblCorModelo";
             lblCorModelo.Size = new Size(91, 17);
             lblCorModelo.TabIndex = 0;
@@ -118,7 +115,7 @@
             lblCliente.AutoSize = true;
             lblCliente.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblCliente.ForeColor = SystemColors.Desktop;
-            lblCliente.Location = new Point(10, 26);
+            lblCliente.Location = new Point(10, 74);
             lblCliente.Name = "lblCliente";
             lblCliente.Size = new Size(52, 17);
             lblCliente.TabIndex = 0;
@@ -129,7 +126,7 @@
             dtInfoHrEntrada.CustomFormat = "HH:mm";
             dtInfoHrEntrada.Font = new Font("Microsoft Sans Serif", 8.25F);
             dtInfoHrEntrada.Format = DateTimePickerFormat.Short;
-            dtInfoHrEntrada.Location = new Point(115, 58);
+            dtInfoHrEntrada.Location = new Point(118, 64);
             dtInfoHrEntrada.Name = "dtInfoHrEntrada";
             dtInfoHrEntrada.ShowUpDown = true;
             dtInfoHrEntrada.Size = new Size(90, 20);
@@ -138,7 +135,7 @@
             // txtCorModelo
             // 
             txtCorModelo.BackColor = SystemColors.ScrollBar;
-            txtCorModelo.Location = new Point(112, 88);
+            txtCorModelo.Location = new Point(112, 143);
             txtCorModelo.Name = "txtCorModelo";
             txtCorModelo.Size = new Size(200, 25);
             txtCorModelo.TabIndex = 1;
@@ -146,7 +143,7 @@
             // txtNomeCliente
             // 
             txtNomeCliente.BackColor = SystemColors.ScrollBar;
-            txtNomeCliente.Location = new Point(112, 23);
+            txtNomeCliente.Location = new Point(112, 71);
             txtNomeCliente.Name = "txtNomeCliente";
             txtNomeCliente.Size = new Size(200, 25);
             txtNomeCliente.TabIndex = 1;
@@ -156,7 +153,7 @@
             lblDataSaida.AutoSize = true;
             lblDataSaida.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblDataSaida.ForeColor = SystemColors.Desktop;
-            lblDataSaida.Location = new Point(5, 57);
+            lblDataSaida.Location = new Point(8, 63);
             lblDataSaida.Name = "lblDataSaida";
             lblDataSaida.Size = new Size(94, 17);
             lblDataSaida.TabIndex = 0;
@@ -173,9 +170,9 @@
             grpMovimentacao.Controls.Add(lblDataSaida);
             grpMovimentacao.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             grpMovimentacao.ForeColor = SystemColors.HotTrack;
-            grpMovimentacao.Location = new Point(353, 169);
+            grpMovimentacao.Location = new Point(353, 102);
             grpMovimentacao.Name = "grpMovimentacao";
-            grpMovimentacao.Size = new Size(424, 212);
+            grpMovimentacao.Size = new Size(424, 274);
             grpMovimentacao.TabIndex = 9;
             grpMovimentacao.TabStop = false;
             grpMovimentacao.Text = "Movimentação";
@@ -189,11 +186,11 @@
             grpCalculo.Controls.Add(lblTarifaVigente);
             grpCalculo.Controls.Add(lblTempoPermanencia);
             grpCalculo.ForeColor = SystemColors.HotTrack;
-            grpCalculo.Location = new Point(0, 89);
+            grpCalculo.Location = new Point(0, 125);
             grpCalculo.Margin = new Padding(3, 2, 3, 2);
             grpCalculo.Name = "grpCalculo";
             grpCalculo.Padding = new Padding(3, 2, 3, 2);
-            grpCalculo.Size = new Size(424, 123);
+            grpCalculo.Size = new Size(424, 149);
             grpCalculo.TabIndex = 5;
             grpCalculo.TabStop = false;
             grpCalculo.Text = "Cálculo do Estacionamento";
@@ -203,7 +200,7 @@
             lblValorPagar.AutoSize = true;
             lblValorPagar.BackColor = Color.FromArgb(223, 247, 231);
             lblValorPagar.ForeColor = SystemColors.Desktop;
-            lblValorPagar.Location = new Point(10, 89);
+            lblValorPagar.Location = new Point(9, 108);
             lblValorPagar.Name = "lblValorPagar";
             lblValorPagar.Size = new Size(92, 17);
             lblValorPagar.TabIndex = 3;
@@ -212,11 +209,11 @@
             // txtValorAPagar
             // 
             txtValorAPagar.BackColor = Color.FromArgb(223, 247, 231);
-            txtValorAPagar.Location = new Point(6, 83);
+            txtValorAPagar.Location = new Point(6, 94);
             txtValorAPagar.Margin = new Padding(3, 2, 3, 2);
             txtValorAPagar.Multiline = true;
             txtValorAPagar.Name = "txtValorAPagar";
-            txtValorAPagar.Size = new Size(405, 30);
+            txtValorAPagar.Size = new Size(405, 46);
             txtValorAPagar.TabIndex = 2;
             txtValorAPagar.TextAlign = HorizontalAlignment.Right;
             // 
@@ -269,7 +266,7 @@
             dtInfoDtEntrada.CustomFormat = "dd/MM/yyyy HH:mm";
             dtInfoDtEntrada.Font = new Font("Microsoft Sans Serif", 8.25F);
             dtInfoDtEntrada.Format = DateTimePickerFormat.Custom;
-            dtInfoDtEntrada.Location = new Point(173, 28);
+            dtInfoDtEntrada.Location = new Point(173, 31);
             dtInfoDtEntrada.Name = "dtInfoDtEntrada";
             dtInfoDtEntrada.Size = new Size(169, 20);
             dtInfoDtEntrada.TabIndex = 4;
@@ -279,7 +276,7 @@
             dateTimePicker1.CustomFormat = "HH:mm";
             dateTimePicker1.Font = new Font("Microsoft Sans Serif", 8.25F);
             dateTimePicker1.Format = DateTimePickerFormat.Custom;
-            dateTimePicker1.Location = new Point(321, 57);
+            dateTimePicker1.Location = new Point(118, 90);
             dateTimePicker1.Name = "dateTimePicker1";
             dateTimePicker1.ShowUpDown = true;
             dateTimePicker1.Size = new Size(90, 20);
@@ -290,7 +287,7 @@
             lblDataHoraEntrada.AutoSize = true;
             lblDataHoraEntrada.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblDataHoraEntrada.ForeColor = SystemColors.Desktop;
-            lblDataHoraEntrada.Location = new Point(5, 26);
+            lblDataHoraEntrada.Location = new Point(10, 31);
             lblDataHoraEntrada.Name = "lblDataHoraEntrada";
             lblDataHoraEntrada.Size = new Size(152, 17);
             lblDataHoraEntrada.TabIndex = 0;
@@ -301,46 +298,16 @@
             lblHoraSaida.AutoSize = true;
             lblHoraSaida.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblHoraSaida.ForeColor = SystemColors.Desktop;
-            lblHoraSaida.Location = new Point(209, 57);
+            lblHoraSaida.Location = new Point(9, 90);
             lblHoraSaida.Name = "lblHoraSaida";
             lblHoraSaida.Size = new Size(96, 17);
             lblHoraSaida.TabIndex = 0;
             lblHoraSaida.Text = "Hora de Saída:";
             // 
-            // maskedTextBox1
-            // 
-            maskedTextBox1.Location = new Point(153, 23);
-            maskedTextBox1.Name = "maskedTextBox1";
-            maskedTextBox1.Size = new Size(133, 27);
-            maskedTextBox1.TabIndex = 2;
-            // 
-            // lblPlacaVeiculo
-            // 
-            lblPlacaVeiculo.AutoSize = true;
-            lblPlacaVeiculo.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblPlacaVeiculo.ForeColor = SystemColors.Desktop;
-            lblPlacaVeiculo.Location = new Point(26, 26);
-            lblPlacaVeiculo.Name = "lblPlacaVeiculo";
-            lblPlacaVeiculo.Size = new Size(108, 17);
-            lblPlacaVeiculo.TabIndex = 1;
-            lblPlacaVeiculo.Text = "Placa do Veículo:";
-            // 
-            // btnBuscarPorPlaca
-            // 
-            btnBuscarPorPlaca.Font = new Font("Segoe UI", 9.75F);
-            btnBuscarPorPlaca.ForeColor = SystemColors.ActiveCaptionText;
-            btnBuscarPorPlaca.Image = Properties.Resources.IcoPesquisaAzul;
-            btnBuscarPorPlaca.ImageAlign = ContentAlignment.MiddleLeft;
-            btnBuscarPorPlaca.Location = new Point(399, 23);
-            btnBuscarPorPlaca.Name = "btnBuscarPorPlaca";
-            btnBuscarPorPlaca.Size = new Size(158, 24);
-            btnBuscarPorPlaca.TabIndex = 0;
-            btnBuscarPorPlaca.Text = "Buscar por Placa";
-            btnBuscarPorPlaca.TextImageRelation = TextImageRelation.ImageBeforeText;
-            btnBuscarPorPlaca.UseVisualStyleBackColor = true;
-            // 
             // grpDadosVeiculo
             // 
+            grpDadosVeiculo.Controls.Add(txtPlacaSaida);
+            grpDadosVeiculo.Controls.Add(lblPlacaSaida);
             grpDadosVeiculo.Controls.Add(textBox2);
             grpDadosVeiculo.Controls.Add(txtCorModelo);
             grpDadosVeiculo.Controls.Add(textBox4);
@@ -352,17 +319,36 @@
             grpDadosVeiculo.Controls.Add(lblCliente);
             grpDadosVeiculo.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             grpDadosVeiculo.ForeColor = SystemColors.HotTrack;
-            grpDadosVeiculo.Location = new Point(20, 169);
+            grpDadosVeiculo.Location = new Point(20, 102);
             grpDadosVeiculo.Name = "grpDadosVeiculo";
-            grpDadosVeiculo.Size = new Size(327, 212);
+            grpDadosVeiculo.Size = new Size(327, 223);
             grpDadosVeiculo.TabIndex = 10;
             grpDadosVeiculo.TabStop = false;
             grpDadosVeiculo.Text = "Dados do Veículo";
             // 
+            // txtPlacaSaida
+            // 
+            txtPlacaSaida.BackColor = SystemColors.ScrollBar;
+            txtPlacaSaida.Location = new Point(112, 31);
+            txtPlacaSaida.Name = "txtPlacaSaida";
+            txtPlacaSaida.Size = new Size(200, 25);
+            txtPlacaSaida.TabIndex = 3;
+            // 
+            // lblPlacaSaida
+            // 
+            lblPlacaSaida.AutoSize = true;
+            lblPlacaSaida.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblPlacaSaida.ForeColor = SystemColors.Desktop;
+            lblPlacaSaida.Location = new Point(10, 34);
+            lblPlacaSaida.Name = "lblPlacaSaida";
+            lblPlacaSaida.Size = new Size(42, 17);
+            lblPlacaSaida.TabIndex = 2;
+            lblPlacaSaida.Text = "Placa:";
+            // 
             // textBox2
             // 
             textBox2.BackColor = SystemColors.ScrollBar;
-            textBox2.Location = new Point(112, 120);
+            textBox2.Location = new Point(112, 179);
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(73, 25);
             textBox2.TabIndex = 1;
@@ -377,7 +363,7 @@
             // textBox1
             // 
             textBox1.BackColor = SystemColors.ScrollBar;
-            textBox1.Location = new Point(112, 57);
+            textBox1.Location = new Point(112, 107);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(200, 25);
             textBox1.TabIndex = 1;
@@ -387,7 +373,7 @@
             lblVaga.AutoSize = true;
             lblVaga.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblVaga.ForeColor = SystemColors.Desktop;
-            lblVaga.Location = new Point(10, 124);
+            lblVaga.Location = new Point(10, 182);
             lblVaga.Name = "lblVaga";
             lblVaga.Size = new Size(40, 17);
             lblVaga.TabIndex = 0;
@@ -398,25 +384,11 @@
             lblPlaca.AutoSize = true;
             lblPlaca.Font = new Font("Segoe UI Semibold", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblPlaca.ForeColor = SystemColors.Desktop;
-            lblPlaca.Location = new Point(10, 59);
+            lblPlaca.Location = new Point(10, 109);
             lblPlaca.Name = "lblPlaca";
             lblPlaca.Size = new Size(42, 17);
             lblPlaca.TabIndex = 0;
             lblPlaca.Text = "Placa:";
-            // 
-            // grpBuscarVeiculo
-            // 
-            grpBuscarVeiculo.Controls.Add(maskedTextBox1);
-            grpBuscarVeiculo.Controls.Add(lblPlacaVeiculo);
-            grpBuscarVeiculo.Controls.Add(btnBuscarPorPlaca);
-            grpBuscarVeiculo.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            grpBuscarVeiculo.ForeColor = SystemColors.HotTrack;
-            grpBuscarVeiculo.Location = new Point(20, 103);
-            grpBuscarVeiculo.Name = "grpBuscarVeiculo";
-            grpBuscarVeiculo.Size = new Size(756, 60);
-            grpBuscarVeiculo.TabIndex = 8;
-            grpBuscarVeiculo.TabStop = false;
-            grpBuscarVeiculo.Text = "Buscar Veículo";
             // 
             // pictureBox1
             // 
@@ -438,9 +410,10 @@
             Controls.Add(pictureBox1);
             Controls.Add(grpMovimentacao);
             Controls.Add(grpDadosVeiculo);
-            Controls.Add(grpBuscarVeiculo);
             Name = "FrmRegistrarSaida";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "FormRegistrarSaida";
+            Load += FrmRegistrarSaida_Load;
             panel1.ResumeLayout(false);
             grpMovimentacao.ResumeLayout(false);
             grpMovimentacao.PerformLayout();
@@ -448,8 +421,6 @@
             grpCalculo.PerformLayout();
             grpDadosVeiculo.ResumeLayout(false);
             grpDadosVeiculo.PerformLayout();
-            grpBuscarVeiculo.ResumeLayout(false);
-            grpBuscarVeiculo.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
         }
@@ -466,11 +437,7 @@
         private TextBox txtNomeCliente;
         private Label lblDataSaida;
         private GroupBox grpMovimentacao;
-        private MaskedTextBox maskedTextBox1;
-        private Label lblPlacaVeiculo;
-        private Button btnBuscarPorPlaca;
         private GroupBox grpDadosVeiculo;
-        private GroupBox grpBuscarVeiculo;
         private Label lblPlaca;
         private TextBox textBox1;
         private DateTimePicker dtInfoDtEntrada;
@@ -488,5 +455,7 @@
         private Label lblValorPagar;
         private TextBox txtValorAPagar;
         private PictureBox pictureBox1;
+        private TextBox txtPlacaSaida;
+        private Label lblPlacaSaida;
     }
 }
