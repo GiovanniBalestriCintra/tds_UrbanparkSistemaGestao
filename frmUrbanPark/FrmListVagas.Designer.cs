@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmListVagas));
             flwCardVagas = new FlowLayoutPanel();
             SuspendLayout();
             // 
@@ -46,6 +47,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
             Controls.Add(flwCardVagas);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "FrmListVagas";
             StartPosition = FormStartPosition.CenterScreen;
             Text = " ";

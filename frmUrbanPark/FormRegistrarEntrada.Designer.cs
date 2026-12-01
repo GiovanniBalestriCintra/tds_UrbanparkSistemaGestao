@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmRegistrarEntrada));
             grpBuscarVeiculo = new GroupBox();
             mskPlacaVeiculo = new MaskedTextBox();
             lblPlacaVeiculo = new Label();
@@ -259,6 +260,7 @@
             btnCancelar.TabIndex = 5;
             btnCancelar.Text = "Cancelar";
             btnCancelar.UseVisualStyleBackColor = false;
+            btnCancelar.Click += btnCancelar_Click;
             // 
             // panel1
             // 
@@ -291,6 +293,7 @@
             Controls.Add(grpDadosVeiculo);
             Controls.Add(grpMovimentacao);
             Controls.Add(grpBuscarVeiculo);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "FrmRegistrarEntrada";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Registrar Entrada";
