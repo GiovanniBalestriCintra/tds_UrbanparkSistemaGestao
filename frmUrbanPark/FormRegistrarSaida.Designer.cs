@@ -39,6 +39,7 @@
             txtNomeCliente = new TextBox();
             lblDataSaida = new Label();
             grpMovimentacao = new GroupBox();
+            btnAtualizarHora = new Button();
             grpCalculo = new GroupBox();
             txtInfoTarifa = new TextBox();
             txtInfoTempoPermanencia = new TextBox();
@@ -163,6 +164,7 @@
             // 
             // grpMovimentacao
             // 
+            grpMovimentacao.Controls.Add(btnAtualizarHora);
             grpMovimentacao.Controls.Add(grpCalculo);
             grpMovimentacao.Controls.Add(dtInfoDtEntrada);
             grpMovimentacao.Controls.Add(dtInfoHrSaida);
@@ -178,6 +180,17 @@
             grpMovimentacao.TabIndex = 9;
             grpMovimentacao.TabStop = false;
             grpMovimentacao.Text = "Movimentação";
+            // 
+            // btnAtualizarHora
+            // 
+            btnAtualizarHora.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnAtualizarHora.Location = new Point(214, 90);
+            btnAtualizarHora.Name = "btnAtualizarHora";
+            btnAtualizarHora.Size = new Size(67, 20);
+            btnAtualizarHora.TabIndex = 6;
+            btnAtualizarHora.Text = "Atualizar";
+            btnAtualizarHora.UseVisualStyleBackColor = true;
+            btnAtualizarHora.Click += btnAtualizarHora_Click;
             // 
             // grpCalculo
             // 
@@ -210,7 +223,7 @@
             // txtInfoTempoPermanencia
             // 
             txtInfoTempoPermanencia.BackColor = SystemColors.ScrollBar;
-            txtInfoTempoPermanencia.ForeColor = SystemColors.ScrollBar;
+            txtInfoTempoPermanencia.ForeColor = SystemColors.Desktop;
             txtInfoTempoPermanencia.Location = new Point(189, 24);
             txtInfoTempoPermanencia.Margin = new Padding(3, 2, 3, 2);
             txtInfoTempoPermanencia.Name = "txtInfoTempoPermanencia";
@@ -450,5 +463,6 @@
         private PictureBox pictureBox1;
         private Panel panel2;
         private Label lblValorAPagar;
+        private Button btnAtualizarHora;
     }
 }

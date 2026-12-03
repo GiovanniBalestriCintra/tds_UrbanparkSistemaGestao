@@ -1,5 +1,7 @@
-﻿using backUrbanPark.Model.DTO;
+﻿using backUrbanPark.Model;
+using backUrbanPark.Model.DTO;
 using backUrbanPark.Repository;
+using backUrbanPark.Services;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -52,8 +54,7 @@ namespace frmUrbanPark
 
             // Movimentação
             dtInfoDtEntrada.Value = _dados.DataHoraEntrada;
-            dtInfoDtSaida.Value = DateTime.Now.Date;
-            dtInfoHrSaida.Value = DateTime.Today.AddHours(DateTime.Now.Hour).AddMinutes(DateTime.Now.Minute);
+
 
             // Somente leitura
             txtPlaca.ReadOnly = true;
@@ -62,8 +63,16 @@ namespace frmUrbanPark
             txtVaga.ReadOnly = true;
             dtInfoDtEntrada.Enabled = false;
 
+            AtualizarHorarioSaida();
+
+            DateTime dataHoraSaida = dtInfoDtSaida.Value.AddHours(dtInfoHrSaida.Value.Hour).AddMinutes(dtInfoHrSaida.Value.Minute).AddSeconds(dtInfoHrSaida.Value.Second);
+
+            CalcularDiferencaPermanencia(_dados.DataHoraEntrada, dataHoraSaida);
 
         }
+
+
+
 
         private void btnCancelar_Click(object sender, EventArgs e)
         {
@@ -71,5 +80,48 @@ namespace frmUrbanPark
             DialogResult = DialogResult.Cancel;
 
         }
+
+        private void btnAtualizarHora_Click(object sender, EventArgs e)
+        {
+            AtualizarHorarioSaida();
+        }
+
+
+
+
+        private void AtualizarHorarioSaida()
+        {
+            dtInfoDtSaida.Value = DateTime.Now.Date;
+            dtInfoHrSaida.Value = DateTime.Today.AddHours(DateTime.Now.Hour).AddMinutes(DateTime.Now.Minute);
+        }
+
+        private void CalcularDiferencaPermanencia(DateTime hInicio, DateTime hFim)
+        {
+            TimeSpan diferenca = hFim - hInicio;
+
+            int qtdHoras = (int)diferenca.TotalHours;   ////// Pode passar de 24 horas
+
+            int qtdTotalHoras = diferenca.Hours;
+            int qtdMinutos = diferenca.Minutes;
+            int qtdDias = diferenca.Days;
+
+            Permanencia tempo = new Permanencia(qtdDias, qtdHoras, qtdTotalHoras, qtdMinutos);
+
+            decimal vlwPagamento = TarifaService.CalcularPagamento(tempo);
+            MessageBox.Show(vlwPagamento.ToString());
+
+
+            if (qtdHoras >= 24)
+            {
+                txtInfoTempoPermanencia.Text = $"{qtdDias.ToString()} {(qtdDias > 1 ? "dias" : "dia")} , {qtdTotalHoras:D2}h : {qtdMinutos:D2}min";
+            }
+            else
+            {
+                txtInfoTempoPermanencia.Text = $"{qtdHoras:D2}:{qtdMinutos:D2} Horas";
+            }
+
+
+        }
+
     }
 }
