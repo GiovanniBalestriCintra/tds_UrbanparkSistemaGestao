@@ -46,6 +46,7 @@
             lblTarifaVigente = new Label();
             lblTempoPermanencia = new Label();
             panel2 = new Panel();
+            txtValorAPagar = new TextBox();
             lblValorPagar = new Label();
             dtInfoDtEntrada = new DateTimePicker();
             dtInfoHrSaida = new DateTimePicker();
@@ -58,7 +59,6 @@
             lblVaga = new Label();
             lblPlaca = new Label();
             pictureBox1 = new PictureBox();
-            txtValorAPagar = new TextBox();
             panel1.SuspendLayout();
             grpMovimentacao.SuspendLayout();
             grpCalculo.SuspendLayout();
@@ -259,10 +259,25 @@
             panel2.BackColor = Color.FromArgb(223, 247, 231);
             panel2.Controls.Add(txtValorAPagar);
             panel2.Controls.Add(lblValorPagar);
-            panel2.Location = new Point(8, 97);
+            panel2.Location = new Point(10, 102);
             panel2.Name = "panel2";
             panel2.Size = new Size(410, 41);
             panel2.TabIndex = 4;
+            // 
+            // txtValorAPagar
+            // 
+            txtValorAPagar.BackColor = Color.FromArgb(223, 247, 231);
+            txtValorAPagar.BorderStyle = BorderStyle.None;
+            txtValorAPagar.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtValorAPagar.ForeColor = Color.Green;
+            txtValorAPagar.Location = new Point(137, 3);
+            txtValorAPagar.Multiline = true;
+            txtValorAPagar.Name = "txtValorAPagar";
+            txtValorAPagar.ReadOnly = true;
+            txtValorAPagar.Size = new Size(273, 35);
+            txtValorAPagar.TabIndex = 4;
+            txtValorAPagar.Text = "R$0,00";
+            txtValorAPagar.TextAlign = HorizontalAlignment.Right;
             // 
             // lblValorPagar
             // 
@@ -394,21 +409,6 @@
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 11;
             pictureBox1.TabStop = false;
-            // 
-            // txtValorAPagar
-            // 
-            txtValorAPagar.BackColor = Color.FromArgb(223, 247, 231);
-            txtValorAPagar.BorderStyle = BorderStyle.None;
-            txtValorAPagar.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            txtValorAPagar.ForeColor = Color.Green;
-            txtValorAPagar.Location = new Point(137, 3);
-            txtValorAPagar.Multiline = true;
-            txtValorAPagar.Name = "txtValorAPagar";
-            txtValorAPagar.ReadOnly = true;
-            txtValorAPagar.Size = new Size(273, 35);
-            txtValorAPagar.TabIndex = 4;
-            txtValorAPagar.Text = "R$0,00";
-            txtValorAPagar.TextAlign = HorizontalAlignment.Right;
             // 
             // FrmRegistrarSaida
             // 
