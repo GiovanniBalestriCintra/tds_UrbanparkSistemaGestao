@@ -58,7 +58,7 @@
             lblVaga = new Label();
             lblPlaca = new Label();
             pictureBox1 = new PictureBox();
-            lblValorAPagar = new Label();
+            txtValorAPagar = new TextBox();
             panel1.SuspendLayout();
             grpMovimentacao.SuspendLayout();
             grpCalculo.SuspendLayout();
@@ -257,8 +257,8 @@
             // panel2
             // 
             panel2.BackColor = Color.FromArgb(223, 247, 231);
+            panel2.Controls.Add(txtValorAPagar);
             panel2.Controls.Add(lblValorPagar);
-            panel2.Controls.Add(lblValorAPagar);
             panel2.Location = new Point(8, 97);
             panel2.Name = "panel2";
             panel2.Size = new Size(410, 41);
@@ -395,18 +395,20 @@
             pictureBox1.TabIndex = 11;
             pictureBox1.TabStop = false;
             // 
-            // lblValorAPagar
+            // txtValorAPagar
             // 
-            lblValorAPagar.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            lblValorAPagar.AutoSize = true;
-            lblValorAPagar.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblValorAPagar.ForeColor = Color.Green;
-            lblValorAPagar.Location = new Point(318, 5);
-            lblValorAPagar.Name = "lblValorAPagar";
-            lblValorAPagar.Size = new Size(87, 32);
-            lblValorAPagar.TabIndex = 0;
-            lblValorAPagar.Text = "R$0,00";
-            lblValorAPagar.TextAlign = ContentAlignment.MiddleCenter;
+            txtValorAPagar.BackColor = Color.FromArgb(223, 247, 231);
+            txtValorAPagar.BorderStyle = BorderStyle.None;
+            txtValorAPagar.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtValorAPagar.ForeColor = Color.Green;
+            txtValorAPagar.Location = new Point(137, 3);
+            txtValorAPagar.Multiline = true;
+            txtValorAPagar.Name = "txtValorAPagar";
+            txtValorAPagar.ReadOnly = true;
+            txtValorAPagar.Size = new Size(273, 35);
+            txtValorAPagar.TabIndex = 4;
+            txtValorAPagar.Text = "R$0,00";
+            txtValorAPagar.TextAlign = HorizontalAlignment.Right;
             // 
             // FrmRegistrarSaida
             // 
@@ -466,6 +468,6 @@
         private PictureBox pictureBox1;
         private Panel panel2;
         private Button btnAtualizarHora;
-        private Label lblValorAPagar;
+        private TextBox txtValorAPagar;
     }
 }

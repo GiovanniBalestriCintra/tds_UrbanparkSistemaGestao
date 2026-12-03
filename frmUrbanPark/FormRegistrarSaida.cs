@@ -123,7 +123,7 @@ namespace frmUrbanPark
                 txtInfoTempoPermanencia.Text = $"{qtdHoras:D2}:{qtdMinutos:D2} Horas";
             }
 
-            lblValorAPagar.Text = vlrPagamento.ToString("C2");
+            txtValorAPagar.Text = vlrPagamento.ToString("C2");
 
 
         }
