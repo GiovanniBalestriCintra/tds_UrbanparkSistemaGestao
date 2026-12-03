@@ -76,7 +76,10 @@ namespace frmUrbanPark
             {
                 FrmRegistrarSaida frmSaida = new FrmRegistrarSaida(cardSelecionado.NumeroVaga, cardSelecionado.IdVaga);
 
-                frmSaida.ShowDialog();
+                if (frmSaida.ShowDialog() == DialogResult.OK)
+                {
+                    CarregarDadosEMontarVisualizacao();
+                }
             }
 
         }

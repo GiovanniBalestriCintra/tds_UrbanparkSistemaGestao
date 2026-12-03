@@ -47,7 +47,6 @@
             lblTempoPermanencia = new Label();
             panel2 = new Panel();
             lblValorPagar = new Label();
-            lblValorAPagar = new Label();
             dtInfoDtEntrada = new DateTimePicker();
             dtInfoHrSaida = new DateTimePicker();
             lblDataHoraEntrada = new Label();
@@ -59,6 +58,7 @@
             lblVaga = new Label();
             lblPlaca = new Label();
             pictureBox1 = new PictureBox();
+            lblValorAPagar = new Label();
             panel1.SuspendLayout();
             grpMovimentacao.SuspendLayout();
             grpCalculo.SuspendLayout();
@@ -88,6 +88,7 @@
             btnRegistrarSaida.TabIndex = 4;
             btnRegistrarSaida.Text = "Registrar Saida";
             btnRegistrarSaida.UseVisualStyleBackColor = false;
+            btnRegistrarSaida.Click += btnRegistrarSaida_Click;
             // 
             // btnCancelar
             // 
@@ -275,17 +276,6 @@
             lblValorPagar.TabIndex = 3;
             lblValorPagar.Text = "Valor a Pagar:";
             // 
-            // lblValorAPagar
-            // 
-            lblValorAPagar.AutoSize = true;
-            lblValorAPagar.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblValorAPagar.ForeColor = Color.Green;
-            lblValorAPagar.Location = new Point(319, 4);
-            lblValorAPagar.Name = "lblValorAPagar";
-            lblValorAPagar.Size = new Size(87, 32);
-            lblValorAPagar.TabIndex = 0;
-            lblValorAPagar.Text = "R$0,00";
-            // 
             // dtInfoDtEntrada
             // 
             dtInfoDtEntrada.CustomFormat = "dd/MM/yyyy HH:mm";
@@ -405,6 +395,19 @@
             pictureBox1.TabIndex = 11;
             pictureBox1.TabStop = false;
             // 
+            // lblValorAPagar
+            // 
+            lblValorAPagar.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            lblValorAPagar.AutoSize = true;
+            lblValorAPagar.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblValorAPagar.ForeColor = Color.Green;
+            lblValorAPagar.Location = new Point(318, 5);
+            lblValorAPagar.Name = "lblValorAPagar";
+            lblValorAPagar.Size = new Size(87, 32);
+            lblValorAPagar.TabIndex = 0;
+            lblValorAPagar.Text = "R$0,00";
+            lblValorAPagar.TextAlign = ContentAlignment.MiddleCenter;
+            // 
             // FrmRegistrarSaida
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -462,7 +465,7 @@
         private Label lblValorPagar;
         private PictureBox pictureBox1;
         private Panel panel2;
-        private Label lblValorAPagar;
         private Button btnAtualizarHora;
+        private Label lblValorAPagar;
     }
 }

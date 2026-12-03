@@ -11,7 +11,7 @@ namespace backUrbanPark.Services
     public class TarifaService
     {
 
-        public static decimal CalcularPagamento(Permanencia tempoPermanencia)
+        public static decimal CalcularPagamento(int qtdDias, int qtdHoras, int qtdMinutos)
         {
 
             decimal valorTotal = 0;
@@ -20,46 +20,38 @@ namespace backUrbanPark.Services
 
             // Horas íncluidas 1 - 12 // Horas adicionais - 6 // Pernoite - 35 // Diária - 50
 
-            if (tarifaVigente != null || tempoPermanencia != null)
-            {
-                if (tempoPermanencia.DiasPermanencia >= 1)
-                {
-                    valorTotal += tarifaVigente.ValorDiaria * tempoPermanencia.DiasPermanencia;
-                }
 
-                if (tempoPermanencia.HorasTotalPermanencia >= 1)
-                {
-                    valorTotal += tarifaVigente.ValorInicial;
-
-                    if (tempoPermanencia.HorasTotalPermanencia > 1)
-                    {
-                        valorTotal += tarifaVigente.ValorHoraAdicional * tempoPermanencia.HorasTotalPermanencia - 1;
-                    }
-                }
-            }
-
-
-            if (tarifaVigente != null && tempoPermanencia != null)
+            if (tarifaVigente != null)
             {
                 // Calculo de diárias ---
-                if (tempoPermanencia.DiasPermanencia >= 1)
+                if (qtdDias >= 1)
                 {
-                    valorTotal += tarifaVigente.ValorDiaria * tempoPermanencia.DiasPermanencia;
+                    valorTotal += tarifaVigente.ValorDiaria * qtdDias;
+                }
+
+                //Minutos adicionais
+                if (qtdMinutos >= 15)
+                {
+                    valorTotal += tarifaVigente.ValorHoraAdicional;
                 }
 
                 // Cálculo das horas
-                if (tempoPermanencia.HorasTotalPermanencia >= 1 && tempoPermanencia.MinutosPermanencia >= 15)
+                if (qtdHoras >= 1)
                 {
+                    //Valor primaira hora
                     valorTotal += tarifaVigente.ValorInicial;
+
+                    int horasAdicionais = qtdHoras - 1;
+
+                    valorTotal += tarifaVigente.ValorHoraAdicional * horasAdicionais;
+
                 }
-
-
-
-
-                return valorTotal;
 
             }
 
+            return valorTotal;
         }
-    }
-}
+
+    } // Classe
+
+} // namespace
