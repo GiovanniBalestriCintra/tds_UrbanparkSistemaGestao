@@ -166,4 +166,16 @@
   <data name="bannerCadastrarVeiculo" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\img\bannerCadastrarVeiculo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="icoAddCar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\img\icoAddCar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoAddCliente" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\img\icoAddCliente.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoVaga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\img\icoVaga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bannerTelaInicial" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\img\bannerTelaInicial.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
 </root>

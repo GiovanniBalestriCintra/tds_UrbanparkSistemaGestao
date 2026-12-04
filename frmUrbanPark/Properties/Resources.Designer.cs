@@ -103,6 +103,16 @@ namespace frmUrbanPark.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap bannerTelaInicial {
+            get {
+                object obj = ResourceManager.GetObject("bannerTelaInicial", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap carIconVerde {
             get {
                 object obj = ResourceManager.GetObject("carIconVerde", resourceCulture);
@@ -116,6 +126,26 @@ namespace frmUrbanPark.Properties {
         internal static System.Drawing.Bitmap carIconVermlho {
             get {
                 object obj = ResourceManager.GetObject("carIconVermlho", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icoAddCar {
+            get {
+                object obj = ResourceManager.GetObject("icoAddCar", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icoAddCliente {
+            get {
+                object obj = ResourceManager.GetObject("icoAddCliente", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -156,6 +186,16 @@ namespace frmUrbanPark.Properties {
         internal static System.Drawing.Bitmap IcoPesquisaAzul {
             get {
                 object obj = ResourceManager.GetObject("IcoPesquisaAzul", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icoVaga {
+            get {
+                object obj = ResourceManager.GetObject("icoVaga", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

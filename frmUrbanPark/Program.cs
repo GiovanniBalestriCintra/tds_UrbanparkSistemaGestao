@@ -1,3 +1,5 @@
+using frmUrbanPark.Forms;
+
 namespace frmUrbanPark
 {
     internal static class Program
@@ -11,7 +13,7 @@ namespace frmUrbanPark
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new FrmListVagas());
+            Application.Run(new FrmTelaInicial());
         }
     }
 }
