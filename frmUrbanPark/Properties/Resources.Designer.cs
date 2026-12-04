@@ -63,9 +63,9 @@ namespace frmUrbanPark.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap BannerEntrada3 {
+        internal static System.Drawing.Bitmap bannerCadastrarCliente {
             get {
-                object obj = ResourceManager.GetObject("BannerEntrada3", resourceCulture);
+                object obj = ResourceManager.GetObject("bannerCadastrarCliente", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -73,9 +73,29 @@ namespace frmUrbanPark.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap BannerSaida3 {
+        internal static System.Drawing.Bitmap bannerCadastrarVeiculo {
             get {
-                object obj = ResourceManager.GetObject("BannerSaida3", resourceCulture);
+                object obj = ResourceManager.GetObject("bannerCadastrarVeiculo", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap bannerRegistrarEntradaVeiculo {
+            get {
+                object obj = ResourceManager.GetObject("bannerRegistrarEntradaVeiculo", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap bannerRegistrarSaidaVeiculo {
+            get {
+                object obj = ResourceManager.GetObject("bannerRegistrarSaidaVeiculo", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

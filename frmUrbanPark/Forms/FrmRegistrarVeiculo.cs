@@ -1,10 +1,11 @@
 namespace frmUrbanPark
 {
-    public partial class Form1 : Form
+    public partial class FrmRegistrarVeiculo : Form
     {
-        public Form1()
+        public FrmRegistrarVeiculo()
         {
             InitializeComponent();
         }
+
     }
 }

@@ -275,7 +275,7 @@
             // BannerEntrada
             // 
             BannerEntrada.Dock = DockStyle.Top;
-            BannerEntrada.Image = Properties.Resources.BannerEntrada3;
+            BannerEntrada.Image = Properties.Resources.bannerRegistrarEntradaVeiculo;
             BannerEntrada.Location = new Point(0, 0);
             BannerEntrada.Name = "BannerEntrada";
             BannerEntrada.Size = new Size(800, 75);
